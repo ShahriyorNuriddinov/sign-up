@@ -20,7 +20,7 @@ export default function LoginPage() {
         <h1 className="mb-2 text-center text-3xl font-bold text-slate-900 dark:text-white">
           Welcome
         </h1>
-        <p className="mb-8 text-center text-slate-600 dark:text-slate-400">
+        <p className="mb-10 text-center text-slate-600 dark:text-slate-400">
           Sign in with your account
         </p>
 
